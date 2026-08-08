@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An evidence-grounded human and AI short-form studio for prommer.net">
+  <title>Human Signal Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a href="https://prommer.net" target="_blank" rel="noreferrer">prommer.net ↗</a>
+    <span>Human Signal Studio / working prototype</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">The clone distributes. Tom decides.</p>
+      <h1>Make AI-clone reels feel unmistakably human.</h1>
+      <p class="lede">Four agents turn Thomas Prommer’s published evidence into a short-form storyboard with hand-drawn explainers, deliberately split the performance between AI Tom and real Tom, and block generic or unsupported content before production.</p>
+    </section>
+
+    <section class="controls" aria-labelledby="configure-title">
+      <div>
+        <p class="step-label">01 / Configure</p>
+        <h2 id="configure-title">Choose the audience and source signal.</h2>
+      </div>
+      <div class="fields">
+        <label>Audience
+          <select id="audience">
+            <option value="technology leaders">Technology leaders</option>
+            <option value="founders and operators">Founders and operators</option>
+            <option value="press and podcast producers">Press and podcast producers</option>
+          </select>
+        </label>
+        <label>Topic
+          <select id="topic">
+            <option value="agentic operations">Agentic operations</option>
+            <option value="AI governance">AI governance</option>
+            <option value="AI search">AI search</option>
+          </select>
+        </label>
+        <button id="run">Run agent chain <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="pipeline" aria-labelledby="pipeline-title">
+      <div class="section-heading">
+        <div>
+          <p class="step-label">02 / Agent run</p>
+          <h2 id="pipeline-title">Every handoff stays visible.</h2>
+        </div>
+        <span id="run-status" class="status idle">Ready</span>
+      </div>
+      <div id="agents" class="agent-grid"></div>
+    </section>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <div class="section-heading">
+        <div>
+          <p class="step-label">03 / Human review</p>
+          <h2>Evidence-backed reel package</h2>
+        </div>
+        <button id="download" class="secondary">Download brief</button>
+      </div>
+      <div id="brief"></div>
+      <p class="gate">Nothing is sent or published. A human owns the final edit and decision.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>Built for the We The Flywheel Sr Agentic Engineer assessment.</span>
+    <a href="README.md">How it works ↗</a>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
